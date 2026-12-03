@@ -801,3 +801,17 @@ a:hover .tooltip,
 .section.about {
     isolation: isolate;
 }
+.about-video-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.video-title {
+    font-size: 2.5rem;
+    color: var(--main-color);
+    text-align: center;
+}
